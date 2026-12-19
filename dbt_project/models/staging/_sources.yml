@@ -1,0 +1,14 @@
+version: 2
+
+sources:
+  - name: aneel_bronze
+    description: "Parquets anuais brutos de Interrupções nas Redes de Distribuição da ANEEL."
+    tables:
+      - name: interrupcoes_2025
+        description: "Layout antigo (até dez/2025) - 18 colunas, 19.424.656 linhas brutas."
+        meta:
+          external_location: "{{ env_var('BRONZE_DIR', 'data/bronze/aneel_interrupcoes') }}/interrupcoes_2025.parquet"
+      - name: interrupcoes_2026
+        description: "Layout novo (a partir de jan/2026) - 26 colunas, 8.802.960 linhas brutas."
+        meta:
+          external_location: "{{ env_var('BRONZE_DIR', 'data/bronze/aneel_interrupcoes') }}/interrupcoes_2026.parquet"

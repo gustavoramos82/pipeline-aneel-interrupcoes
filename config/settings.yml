@@ -1,0 +1,27 @@
+aneel:
+  ckan_base_url: "https://dadosabertos.aneel.gov.br/api/3/action/package_show"
+  dataset_id: "ccb25653-f07b-4f28-84c2-62a89d1f5a56"
+
+paths:
+  manifest: "data/_manifest.json"
+  schema_report: "data/_schema_report.json"
+  bronze_dir: "data/bronze/aneel_interrupcoes"
+  gold_dir: "data/gold"
+  warehouse: "data/warehouse.duckdb"
+
+extract:
+  # Lista vazia = baixa TODAS as distribuidoras do Brasil.
+  # Para recortar um subconjunto no futuro, preencha CNPJs com 14 digitos.
+  distributor_cnpjs: []
+  incremental_lookback_days: 90
+  targets:
+    - year: 2025
+      resource_id: "691de320-cb3d-471b-b9ec-8c1b86af8c83"
+      schema_version: "layout_a_ate_2025"
+      cnpj_column: "NumCPFCNPJ"
+      output_file: "interrupcoes_2025.parquet"
+    - year: 2026
+      resource_id: "cf722d0b-aa04-4681-bcd9-8a737e857182"
+      schema_version: "layout_b_2026_plus"
+      cnpj_column: "NumCNPJDistribuidora"
+      output_file: "interrupcoes_2026.parquet"

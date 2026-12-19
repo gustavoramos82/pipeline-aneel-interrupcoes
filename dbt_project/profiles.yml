@@ -1,0 +1,11 @@
+aneel_interrupcoes:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: "{{ env_var('DBT_DUCKDB_PATH', 'data/warehouse.duckdb') }}"
+      threads: 1
+      settings:
+        preserve_insertion_order: false
+        memory_limit: "3GB"
+        threads: 2

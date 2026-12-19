@@ -1,0 +1,21 @@
+# Ambientes e caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+dbt_packages/
+logs/
+target/
+
+# Dados brutos / intermédios / Gold pesados (evitar inflar o repo)
+data/raw/
+data/bronze/
+data/silver/
+data/gold/*.parquet
+*.duckdb
+*.duckdb.wal
+
+# Temporários do Power BI / Windows
+~$*.pbix
+Thumbs.db
+desktop.ini

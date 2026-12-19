@@ -1,0 +1,88 @@
+version: 2
+
+models:
+  - name: d_distribuidora
+    columns:
+      - name: cnpj_distribuidora
+        data_tests: [not_null, unique]
+      - name: sig_agente
+        data_tests: [not_null]
+
+  - name: d_conjunto_eletrico
+    columns:
+      - name: sk_conjunto
+        data_tests: [not_null, unique]
+
+  - name: d_causa_interrupcao
+    columns:
+      - name: sk_causa
+        data_tests: [not_null, unique]
+      - name: dsc_tipo_interrupcao
+        data_tests:
+          - not_null
+          - accepted_values:
+              values: ["Programada", "Não Programada", "Não informado"]
+
+  - name: d_calendario
+    columns:
+      - name: data_sk
+        data_tests: [not_null, unique]
+
+  - name: f_conjunto_universo_mes
+    columns:
+      - name: sk_conjunto_mes
+        data_tests: [not_null, unique]
+      - name: data_mes_sk
+        data_tests:
+          - not_null
+          - relationships:
+              to: ref('d_calendario')
+              field: data_sk
+      - name: cnpj_distribuidora
+        data_tests:
+          - not_null
+          - relationships:
+              to: ref('d_distribuidora')
+              field: cnpj_distribuidora
+      - name: sk_conjunto
+        data_tests:
+          - not_null
+          - relationships:
+              to: ref('d_conjunto_eletrico')
+              field: sk_conjunto
+      - name: qtd_ucs_ativas_conjunto
+        data_tests: [not_null]
+
+  - name: f_interrupcoes
+    columns:
+      - name: sk_fato_mensal
+        data_tests: [not_null, unique]
+      - name: data_mes_sk
+        data_tests:
+          - not_null
+          - relationships:
+              to: ref('d_calendario')
+              field: data_sk
+      - name: cnpj_distribuidora
+        data_tests:
+          - not_null
+          - relationships:
+              to: ref('d_distribuidora')
+              field: cnpj_distribuidora
+      - name: sk_conjunto
+        data_tests:
+          - not_null
+          - relationships:
+              to: ref('d_conjunto_eletrico')
+              field: sk_conjunto
+      - name: sk_causa
+        data_tests:
+          - not_null
+          - relationships:
+              to: ref('d_causa_interrupcao')
+              field: sk_causa
+
+  - name: mart_qualidade_ingestao
+    columns:
+      - name: schema_version
+        data_tests: [not_null, unique]

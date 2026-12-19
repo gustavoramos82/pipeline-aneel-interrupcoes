@@ -1,0 +1,647 @@
+{
+  "schema_2025": [
+    {
+      "name": "DatGeracaoConjuntoDados",
+      "type": "DATE"
+    },
+    {
+      "name": "IdeConjuntoUnidadeConsumidora",
+      "type": "BIGINT"
+    },
+    {
+      "name": "DscConjuntoUnidadeConsumidora",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "DscAlimentadorSubestacao",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "DscSubestacaoDistribuicao",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "NumOrdemInterrupcao",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "DscTipoInterrupcao",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "IdeMotivoInterrupcao",
+      "type": "BIGINT"
+    },
+    {
+      "name": "DatInicioInterrupcao",
+      "type": "TIMESTAMP"
+    },
+    {
+      "name": "DatFimInterrupcao",
+      "type": "TIMESTAMP"
+    },
+    {
+      "name": "DscFatoGeradorInterrupcao",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "NumNivelTensao",
+      "type": "BIGINT"
+    },
+    {
+      "name": "NumUnidadeConsumidora",
+      "type": "BIGINT"
+    },
+    {
+      "name": "NumConsumidorConjunto",
+      "type": "BIGINT"
+    },
+    {
+      "name": "NumAno",
+      "type": "BIGINT"
+    },
+    {
+      "name": "NomAgenteRegulado",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "SigAgente",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "NumCPFCNPJ",
+      "type": "BIGINT"
+    }
+  ],
+  "schema_2026": [
+    {
+      "name": "DatGeracaoConjuntoDados",
+      "type": "DATE"
+    },
+    {
+      "name": "NumCNPJDistribuidora",
+      "type": "BIGINT"
+    },
+    {
+      "name": "NomAgente",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "SigAgente",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "CodMunicipioIBGE",
+      "type": "BIGINT"
+    },
+    {
+      "name": "CodInterrupcao",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "CodEvento",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "CodOcorrencia",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "CodConjUnidadeConsumidora",
+      "type": "BIGINT"
+    },
+    {
+      "name": "DscConjuntoUnidadeConsumidora",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "CodAlimentador",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "CodSubestacao",
+      "type": "BIGINT"
+    },
+    {
+      "name": "AnoCompetencia",
+      "type": "BIGINT"
+    },
+    {
+      "name": "MesCompetencia",
+      "type": "BIGINT"
+    },
+    {
+      "name": "DscLocalizacaoInterrupcao",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "DscMotivoExpurgo",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "DatInicioInterrupcao",
+      "type": "TIMESTAMP"
+    },
+    {
+      "name": "DatFimInterrupcao",
+      "type": "TIMESTAMP"
+    },
+    {
+      "name": "DscFatoGeradorOrigem",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "DscFatoGeradorTipo",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "DscFatoGeradorCausa",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "DscFatoGeradorDetalhe",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "NumNivelTensao",
+      "type": "BIGINT"
+    },
+    {
+      "name": "QtdConsumidoresAfetados",
+      "type": "BIGINT"
+    },
+    {
+      "name": "QtdConsumidoresAtivos",
+      "type": "BIGINT"
+    },
+    {
+      "name": "DscTipoElementoInterrompido",
+      "type": "VARCHAR"
+    }
+  ],
+  "months_2026": [
+    {
+      "ano": 2026,
+      "mes": 1,
+      "linhas": 1492382
+    },
+    {
+      "ano": 2026,
+      "mes": 2,
+      "linhas": 900265
+    },
+    {
+      "ano": 2026,
+      "mes": 3,
+      "linhas": 844328
+    },
+    {
+      "ano": 2026,
+      "mes": 4,
+      "linhas": 719009
+    },
+    {
+      "ano": 2026,
+      "mes": 5,
+      "linhas": 731166
+    },
+    {
+      "ano": 2026,
+      "mes": 6,
+      "linhas": 701492
+    },
+    {
+      "ano": 2026,
+      "mes": 7,
+      "linhas": 747601
+    },
+    {
+      "ano": 2026,
+      "mes": 8,
+      "linhas": 758543
+    },
+    {
+      "ano": 2026,
+      "mes": 9,
+      "linhas": 913772
+    },
+    {
+      "ano": 2026,
+      "mes": 10,
+      "linhas": 993780
+    },
+    {
+      "ano": 2026,
+      "mes": 11,
+      "linhas": 622
+    }
+  ],
+  "distributors": [
+    {
+      "cnpj": "6981180000116",
+      "nome": "CEMIG DISTRIBUICAO S.A",
+      "linhas_2025": 1955714,
+      "linhas_2026": 865076,
+      "total_25_26": 2820790
+    },
+    {
+      "cnpj": "4368898000106",
+      "nome": "COPEL DISTRIBUICAO S.A.",
+      "linhas_2025": 1370958,
+      "linhas_2026": 642857,
+      "total_25_26": 2013815
+    },
+    {
+      "cnpj": "33050196000188",
+      "nome": "COMPANHIA PAULISTA DE FORCA E LUZ",
+      "linhas_2025": 718000,
+      "linhas_2026": 484668,
+      "total_25_26": 1202668
+    },
+    {
+      "cnpj": "2016440000162",
+      "nome": "RGE SUL DISTRIBUIDORA DE ENERGIA S.A.",
+      "linhas_2025": 565808,
+      "linhas_2026": 483321,
+      "total_25_26": 1049129
+    },
+    {
+      "cnpj": "1543032000104",
+      "nome": "Companhia Energética de Goiás",
+      "linhas_2025": 1219060,
+      "linhas_2026": 441710,
+      "total_25_26": 1660770
+    },
+    {
+      "cnpj": "61695227000193",
+      "nome": "ELETROPAULO METROPOLITANA ELETRICIDADE DE SAO PAULO S.A.",
+      "linhas_2025": 948870,
+      "linhas_2026": 438822,
+      "total_25_26": 1387692
+    },
+    {
+      "cnpj": "33050071000158",
+      "nome": "AMPLA ENERGIA E SERVICOS S.A.",
+      "linhas_2025": 804410,
+      "linhas_2026": 404166,
+      "total_25_26": 1208576
+    },
+    {
+      "cnpj": "7047251000170",
+      "nome": "COMPANHIA ENERGETICA DO CEARA",
+      "linhas_2025": 809696,
+      "linhas_2026": 360154,
+      "total_25_26": 1169850
+    },
+    {
+      "cnpj": "4895728000180",
+      "nome": "EQUATORIAL PARA DISTRIBUIDORA DE ENERGIA S.A.",
+      "linhas_2025": 836784,
+      "linhas_2026": 348732,
+      "total_25_26": 1185516
+    },
+    {
+      "cnpj": "60444437000146",
+      "nome": "LIGHT SERVICOS DE ELETRICIDADE S A",
+      "linhas_2025": 773734,
+      "linhas_2026": 332224,
+      "total_25_26": 1105958
+    },
+    {
+      "cnpj": "15139629000194",
+      "nome": "COMPANHIA DE ELETRICIDADE DO ESTADO DA BAHIA COELBA",
+      "linhas_2025": 591308,
+      "linhas_2026": 294749,
+      "total_25_26": 886057
+    },
+    {
+      "cnpj": "3467321000199",
+      "nome": "ENERGISA MATO GROSSO - DISTRIBUIDORA DE ENERGIA S.A.",
+      "linhas_2025": 760406,
+      "linhas_2026": 284702,
+      "total_25_26": 1045108
+    },
+    {
+      "cnpj": "6272793000184",
+      "nome": "EQUATORIAL MARANHAO DISTRIBUIDORA DE ENERGIA S.A",
+      "linhas_2025": 777972,
+      "linhas_2026": 284167,
+      "total_25_26": 1062139
+    },
+    {
+      "cnpj": "10835932000108",
+      "nome": "COMPANHIA ENERGETICA DE PERNAMBUCO",
+      "linhas_2025": 520556,
+      "linhas_2026": 274420,
+      "total_25_26": 794976
+    },
+    {
+      "cnpj": "8467115000100",
+      "nome": "COMPANHIA ESTADUAL DE DISTRIBUICAO DE ENERGIA ELETRICA - CEEE-D",
+      "linhas_2025": 664382,
+      "linhas_2026": 240056,
+      "total_25_26": 904438
+    },
+    {
+      "cnpj": "2328280000197",
+      "nome": "ELEKTRO REDES S.A.",
+      "linhas_2025": 528674,
+      "linhas_2026": 234596,
+      "total_25_26": 763270
+    },
+    {
+      "cnpj": "6840748000189",
+      "nome": "EQUATORIAL PIAUI DISTRIBUIDORA DE ENERGIA S.A",
+      "linhas_2025": 670272,
+      "linhas_2026": 230954,
+      "total_25_26": 901226
+    },
+    {
+      "cnpj": "15413826000150",
+      "nome": "ENERGISA MATO GROSSO DO SUL - DISTRIBUIDORA DE ENERGIA S.A.",
+      "linhas_2025": 496734,
+      "linhas_2026": 219631,
+      "total_25_26": 716365
+    },
+    {
+      "cnpj": "8336783000190",
+      "nome": "CELESC DISTRIBUICAO S.A",
+      "linhas_2025": 434416,
+      "linhas_2026": 196336,
+      "total_25_26": 630752
+    },
+    {
+      "cnpj": "28152650000171",
+      "nome": "EDP ESPIRITO SANTO DISTRIBUICAO DE ENERGIA S.A.",
+      "linhas_2025": 378830,
+      "linhas_2026": 187170,
+      "total_25_26": 566000
+    },
+    {
+      "cnpj": "12272084000100",
+      "nome": "EQUATORIAL ALAGOAS DISTRIBUIDORA DE ENERGIA S.A.",
+      "linhas_2025": 371946,
+      "linhas_2026": 156491,
+      "total_25_26": 528437
+    },
+    {
+      "cnpj": "9095183000140",
+      "nome": "Saelpa S/A de Eletrificação da Paraíba",
+      "linhas_2025": 309888,
+      "linhas_2026": 143071,
+      "total_25_26": 452959
+    },
+    {
+      "cnpj": "25086034000171",
+      "nome": "ENERGISA TOCANTINS DISTRIBUIDORA DE ENERGIA S.A.",
+      "linhas_2025": 316744,
+      "linhas_2026": 129846,
+      "total_25_26": 446590
+    },
+    {
+      "cnpj": "2302100000106",
+      "nome": "EDP SAO PAULO DISTRIBUICAO DE ENERGIA S.A.",
+      "linhas_2025": 275110,
+      "linhas_2026": 125633,
+      "total_25_26": 400743
+    },
+    {
+      "cnpj": "2341467000120",
+      "nome": "AMBAR ENERGIA AMAZONAS S.A.",
+      "linhas_2025": 325746,
+      "linhas_2026": 122075,
+      "total_25_26": 447821
+    },
+    {
+      "cnpj": "4172213000151",
+      "nome": "COMPANHIA PIRATININGA DE FORCA E LUZ",
+      "linhas_2025": 200056,
+      "linhas_2026": 107637,
+      "total_25_26": 307693
+    },
+    {
+      "cnpj": "5914650000166",
+      "nome": "ENERGISA RONDONIA - DISTRIBUIDORA DE ENERGIA S.A",
+      "linhas_2025": 270510,
+      "linhas_2026": 97620,
+      "total_25_26": 368130
+    },
+    {
+      "cnpj": "7282377000120",
+      "nome": "ENERGISA SUL-SUDESTE - DISTRIBUIDORA DE ENERGIA S.A.",
+      "linhas_2025": 227738,
+      "linhas_2026": 95832,
+      "total_25_26": 323570
+    },
+    {
+      "cnpj": "8324196000181",
+      "nome": "COMPANHIA ENERGETICA DO RIO GRANDE DO NORTE COSERN",
+      "linhas_2025": 200608,
+      "linhas_2026": 90063,
+      "total_25_26": 290671
+    },
+    {
+      "cnpj": "7522669000192",
+      "nome": "NEOENERGIA DISTRIBUICAO BRASILIA S.A.",
+      "linhas_2025": 230328,
+      "linhas_2026": 84464,
+      "total_25_26": 314792
+    },
+    {
+      "cnpj": "13017462000163",
+      "nome": "Empresa Energética de Sergipe S/A.",
+      "linhas_2025": 173476,
+      "linhas_2026": 78421,
+      "total_25_26": 251897
+    },
+    {
+      "cnpj": "53859112000169",
+      "nome": "COMPANHIA JAGUARI DE ENERGIA",
+      "linhas_2025": 92440,
+      "linhas_2026": 77348,
+      "total_25_26": 169788
+    },
+    {
+      "cnpj": "19527639000158",
+      "nome": "Companhia Força e Luz Cataguazes-Leopoldina",
+      "linhas_2025": 158932,
+      "linhas_2026": 63881,
+      "total_25_26": 222813
+    },
+    {
+      "cnpj": "4065033000170",
+      "nome": "ENERGISA ACRE - DISTRIBUIDORA DE ENERGIA S.A",
+      "linhas_2025": 148146,
+      "linhas_2026": 58539,
+      "total_25_26": 206685
+    },
+    {
+      "cnpj": "5965546000109",
+      "nome": "COMPANHIA DE ELETRICIDADE DO AMAPA CEA",
+      "linhas_2025": 103002,
+      "linhas_2026": 43547,
+      "total_25_26": 146549
+    },
+    {
+      "cnpj": "2341470000144",
+      "nome": "AMBAR ENERGIA RORAIMA S.A.",
+      "linhas_2025": 61926,
+      "linhas_2026": 26191,
+      "total_25_26": 88117
+    },
+    {
+      "cnpj": "13255658000196",
+      "nome": "COMPANHIA SUL SERGIPANA DE ELETRICIDADE",
+      "linhas_2025": 32070,
+      "linhas_2026": 13267,
+      "total_25_26": 45337
+    },
+    {
+      "cnpj": "27485069000109",
+      "nome": "EMPRESA LUZ E FORCA SANTA MARIA S A",
+      "linhas_2025": 27086,
+      "linhas_2026": 12752,
+      "total_25_26": 39838
+    },
+    {
+      "cnpj": "1377555000110",
+      "nome": "COMPANHIA HIDROELETRICA SAO PATRICIO - CHESP",
+      "linhas_2025": 14684,
+      "linhas_2026": 5806,
+      "total_25_26": 20490
+    },
+    {
+      "cnpj": "75805895000130",
+      "nome": "COMPANHIA CAMPOLARGUENSE DE ENERGIA COCEL",
+      "linhas_2025": 10046,
+      "linhas_2026": 4087,
+      "total_25_26": 14133
+    },
+    {
+      "cnpj": "88446034000155",
+      "nome": "CENTRAIS ELETRICAS DE CARAZINHO SA",
+      "linhas_2025": 7660,
+      "linhas_2026": 3761,
+      "total_25_26": 11421
+    },
+    {
+      "cnpj": "83855973000130",
+      "nome": "DCELT DISTRIBUIDORA CATARINENSE DE ENERGIA ELETRICA S/A",
+      "linhas_2025": 7676,
+      "linhas_2026": 3635,
+      "total_25_26": 11311
+    },
+    {
+      "cnpj": "83647990000181",
+      "nome": "COOPERATIVA ALIANCA",
+      "linhas_2025": 7944,
+      "linhas_2026": 2892,
+      "total_25_26": 10836
+    },
+    {
+      "cnpj": "89889604000144",
+      "nome": "NOVA PALMA ENERGIA LTDA",
+      "linhas_2025": 3852,
+      "linhas_2026": 1994,
+      "total_25_26": 5846
+    },
+    {
+      "cnpj": "23664303000104",
+      "nome": "DME DISTRIBUICAO S.A. - DMED",
+      "linhas_2025": 4328,
+      "linhas_2026": 1919,
+      "total_25_26": 6247
+    },
+    {
+      "cnpj": "95289500000100",
+      "nome": "DEPARTAMENTO MUNICIPAL DE ENERGIA DE IJUI",
+      "linhas_2025": 3966,
+      "linhas_2026": 1772,
+      "total_25_26": 5738
+    },
+    {
+      "cnpj": "91982348000187",
+      "nome": "HIDROPAN DISTRIBUICAO DE ENERGIA S.A.",
+      "linhas_2025": 1560,
+      "linhas_2026": 744,
+      "total_25_26": 2304
+    },
+    {
+      "cnpj": "79850574000109",
+      "nome": "FORCA E LUZ CORONEL VIVIDA LTDA",
+      "linhas_2025": 882,
+      "linhas_2026": 575,
+      "total_25_26": 1457
+    },
+    {
+      "cnpj": "86531175000140",
+      "nome": "EMPRESA FORCA E LUZ DE URUSSANGA LTDA",
+      "linhas_2025": 1302,
+      "linhas_2026": 236,
+      "total_25_26": 1538
+    },
+    {
+      "cnpj": "86301124000122",
+      "nome": "EMPRESA FORCA E LUZ JOAO CESA LTDA",
+      "linhas_2025": 486,
+      "linhas_2026": 232,
+      "total_25_26": 718
+    },
+    {
+      "cnpj": "97578090000134",
+      "nome": "MUXFELDT MARIN E CIA LTDA",
+      "linhas_2025": 268,
+      "linhas_2026": 118,
+      "total_25_26": 386
+    },
+    {
+      "cnpj": "98042963000152",
+      "nome": "COOPERATIVA DE DISTRIBUICAO DE ENERGIA ENTRE RIOS LTDA",
+      "linhas_2025": 7666,
+      "linhas_2026": 0,
+      "total_25_26": 7666
+    }
+  ],
+  "expurgos_2026": [
+    {
+      "motivo": "Não houve Expurgo",
+      "linhas": 6457587
+    },
+    {
+      "motivo": "Interrupção em Situação de Emergência (ISE) por meio de CHI",
+      "linhas": 1311553
+    },
+    {
+      "motivo": "Interrupção ocorrida em Dia Crítico",
+      "linhas": 540938
+    },
+    {
+      "motivo": "Falha nas instalações da unidade consumidora sem afetar terceiros",
+      "linhas": 370664
+    },
+    {
+      "motivo": "Suspensão por inadimplemento do consumidor",
+      "linhas": 67729
+    },
+    {
+      "motivo": "Interrupção de origem externa ao sistema de distribuição",
+      "linhas": 29039
+    },
+    {
+      "motivo": "Obras de interesse exclusivo do usuário",
+      "linhas": 18553
+    },
+    {
+      "motivo": "Interrupção em Situação de Emergência (ISE) por meio de decreto",
+      "linhas": 6505
+    },
+    {
+      "motivo": "Interrupção oriunda de atuação de ERAC estabelecido pelo ONS",
+      "linhas": 385
+    },
+    {
+      "motivo": "Interrupção vinculada a programa de racionamento instituído pela União",
+      "linhas": 7
+    }
+  ]
+}

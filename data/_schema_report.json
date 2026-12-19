@@ -1,0 +1,247 @@
+{
+  "inspected": [
+    {
+      "index": 8,
+      "id": "691de320-cb3d-471b-b9ec-8c1b86af8c83",
+      "name": "interrupcoes-energia-eletrica-2025.parquet",
+      "last_modified": "2026-11-12T17:34:39.604642",
+      "url": "https://dadosabertos.aneel.gov.br/dataset/ccb25653-f07b-4f28-84c2-62a89d1f5a56/resource/691de320-cb3d-471b-b9ec-8c1b86af8c83/download/interrupcoes-energia-eletrica-2025.parquet",
+      "column_count": 18,
+      "columns": [
+        {
+          "name": "DatGeracaoConjuntoDados",
+          "type": "DATE"
+        },
+        {
+          "name": "IdeConjuntoUnidadeConsumidora",
+          "type": "BIGINT"
+        },
+        {
+          "name": "DscConjuntoUnidadeConsumidora",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "DscAlimentadorSubestacao",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "DscSubestacaoDistribuicao",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "NumOrdemInterrupcao",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "DscTipoInterrupcao",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "IdeMotivoInterrupcao",
+          "type": "BIGINT"
+        },
+        {
+          "name": "DatInicioInterrupcao",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "DatFimInterrupcao",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "DscFatoGeradorInterrupcao",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "NumNivelTensao",
+          "type": "BIGINT"
+        },
+        {
+          "name": "NumUnidadeConsumidora",
+          "type": "BIGINT"
+        },
+        {
+          "name": "NumConsumidorConjunto",
+          "type": "BIGINT"
+        },
+        {
+          "name": "NumAno",
+          "type": "BIGINT"
+        },
+        {
+          "name": "NomAgenteRegulado",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "SigAgente",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "NumCPFCNPJ",
+          "type": "BIGINT"
+        }
+      ],
+      "row_count": 19424656,
+      "count_error": null
+    },
+    {
+      "index": 9,
+      "id": "cf722d0b-aa04-4681-bcd9-8a737e857182",
+      "name": "interrupcoes-energia-eletrica-2026.parquet",
+      "last_modified": "2026-12-14T12:50:41.462519",
+      "url": "https://dadosabertos.aneel.gov.br/dataset/ccb25653-f07b-4f28-84c2-62a89d1f5a56/resource/cf722d0b-aa04-4681-bcd9-8a737e857182/download/interrupcoes-energia-eletrica-2026.parquet",
+      "column_count": 26,
+      "columns": [
+        {
+          "name": "DatGeracaoConjuntoDados",
+          "type": "DATE"
+        },
+        {
+          "name": "NumCNPJDistribuidora",
+          "type": "BIGINT"
+        },
+        {
+          "name": "NomAgente",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "SigAgente",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "CodMunicipioIBGE",
+          "type": "BIGINT"
+        },
+        {
+          "name": "CodInterrupcao",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "CodEvento",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "CodOcorrencia",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "CodConjUnidadeConsumidora",
+          "type": "BIGINT"
+        },
+        {
+          "name": "DscConjuntoUnidadeConsumidora",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "CodAlimentador",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "CodSubestacao",
+          "type": "BIGINT"
+        },
+        {
+          "name": "AnoCompetencia",
+          "type": "BIGINT"
+        },
+        {
+          "name": "MesCompetencia",
+          "type": "BIGINT"
+        },
+        {
+          "name": "DscLocalizacaoInterrupcao",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "DscMotivoExpurgo",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "DatInicioInterrupcao",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "DatFimInterrupcao",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "DscFatoGeradorOrigem",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "DscFatoGeradorTipo",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "DscFatoGeradorCausa",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "DscFatoGeradorDetalhe",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "NumNivelTensao",
+          "type": "BIGINT"
+        },
+        {
+          "name": "QtdConsumidoresAfetados",
+          "type": "BIGINT"
+        },
+        {
+          "name": "QtdConsumidoresAtivos",
+          "type": "BIGINT"
+        },
+        {
+          "name": "DscTipoElementoInterrompido",
+          "type": "VARCHAR"
+        }
+      ],
+      "row_count": 8802960,
+      "count_error": null
+    }
+  ],
+  "diffs": [
+    {
+      "base_name": "interrupcoes-energia-eletrica-2025.parquet",
+      "other_name": "interrupcoes-energia-eletrica-2026.parquet",
+      "only_in_base": [
+        "DscAlimentadorSubestacao",
+        "DscFatoGeradorInterrupcao",
+        "DscSubestacaoDistribuicao",
+        "DscTipoInterrupcao",
+        "IdeConjuntoUnidadeConsumidora",
+        "IdeMotivoInterrupcao",
+        "NomAgenteRegulado",
+        "NumAno",
+        "NumCPFCNPJ",
+        "NumConsumidorConjunto",
+        "NumOrdemInterrupcao",
+        "NumUnidadeConsumidora"
+      ],
+      "only_in_other": [
+        "AnoCompetencia",
+        "CodAlimentador",
+        "CodConjUnidadeConsumidora",
+        "CodEvento",
+        "CodInterrupcao",
+        "CodMunicipioIBGE",
+        "CodOcorrencia",
+        "CodSubestacao",
+        "DscFatoGeradorCausa",
+        "DscFatoGeradorDetalhe",
+        "DscFatoGeradorOrigem",
+        "DscFatoGeradorTipo",
+        "DscLocalizacaoInterrupcao",
+        "DscMotivoExpurgo",
+        "DscTipoElementoInterrompido",
+        "MesCompetencia",
+        "NomAgente",
+        "NumCNPJDistribuidora",
+        "QtdConsumidoresAfetados",
+        "QtdConsumidoresAtivos"
+      ],
+      "type_changes": []
+    }
+  ]
+}
